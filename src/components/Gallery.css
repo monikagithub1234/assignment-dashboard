@@ -1,0 +1,103 @@
+.gallery-widget {
+  background: #525558;
+  border-radius: 12px;
+  border: 1px solid #090909;
+  box-shadow: 0px 4px 6px -1px rgba(0, 0, 0, 0.1), 0px 2px 4px -1px rgba(0, 0, 0, 0.06);
+  padding: 24px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  transition: all 0.3s ease-in-out;
+}
+
+.gallery-widget:hover {
+  box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1), 0px 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transform: translateY(-2px);
+}
+
+.gallery-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.gallery-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+}
+
+.add-image-btn {
+  background: #636161;
+  color: #374151;
+  border: 1px solid #0d0d0d;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-family: inherit;
+}
+
+.add-image-btn:hover {
+  background: #505257;
+  color: #ddc8c8;
+  border-color: #6c6cee;
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 8px rgba(50, 76, 131, 0.3);
+}
+
+.add-image-btn:active {
+  transform: translateY(0);
+  box-shadow: 0px 2px 4px rgba(37, 99, 235, 0.2);
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.image-placeholder {
+  aspect-ratio: 1;
+  background: linear-gradient(135deg, #F3F4F6 0%, #E5E7EB 100%);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #53565c;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.image-placeholder::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.1) 0%, rgba(37, 99, 235, 0.05) 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.image-placeholder:hover::before {
+  opacity: 1;
+}
+
+.image-placeholder:hover {
+  border-color: #4c5059;
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0px 8px 16px rgba(37, 99, 235, 0.2);
+}
+
+.placeholder-text {
+  color: #6B7280;
+  font-size: 14px;
+  font-weight: 500;
+  position: relative;
+  z-index: 1;
+}
